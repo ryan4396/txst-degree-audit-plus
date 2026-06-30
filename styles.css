@@ -1,0 +1,36 @@
+#sectionTable .txst-location-header,
+#sectionTable .txst-location-cell,
+#sectionTable .txst-dates-header,
+#sectionTable .txst-dates-cell {
+  white-space: nowrap;
+}
+
+#sectionTable .txst-location-cell {
+  font-weight: 500;
+}
+
+.txst-hb2504-link {
+  align-items: center;
+  background: #f4f8fb;
+  border: 1px solid #c7d8e7;
+  border-radius: 6px;
+  color: #005ea8;
+  display: inline-flex;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: -4px 0 24px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.txst-hb2504-link:hover,
+.txst-hb2504-link:visited {
+  color: #005ea8;
+}
+
+.txst-hb2504-link:hover {
+  background: #eaf3fa;
+  border-color: #8db8da;
+  text-decoration: underline;
+}
