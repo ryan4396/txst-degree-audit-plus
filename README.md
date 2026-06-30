@@ -2,6 +2,8 @@
 
 Chrome extension for Texas State University degree audit pages. It improves course information dialogs by adding quick HB2504 links, meeting date ranges, and building/room locations for each available section.
 
+![Improvements](store-assets/txst-degree-audit-plus-screenshot-1280x800.png)
+
 ## Features
 
 - Adds an HB2504 course link beneath the course dialog heading.
